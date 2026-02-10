@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='wheat.css') }}">
+    <title>Wheat Information</title>
+</head>
+<body>
+
+    <header class="header">
+        <h1>Major Crops</h1>
+        <nav>
+            <a href="login">Home</a>
+            <a href="login">Service</a>
+            <a href="contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="background-container">
+        <div id="wheat-info" class="wheat-info">
+            <h2>Jute - General Information</h2>
+            <nav>
+                <a href="jute">English</a>
+                <a href="jutehindi">Hindi</a>
+                <a href="jutemarathi">Marathi</a>
+            </nav>
+            <p>Jute is an important natural fibre crop in India next to cotton. In trade and industry, jute and mesta crop together known 
+                as raw jute as their uses are almost same. Raw jute plays an important role in the country’s economy. Raw jute was originally 
+                considered as a source of raw material for packaging industries only. But it has now emerged as a versatile raw material for
+                 diverse applications, such as, textile industries, paper industries, building and automotive industries, use as soil saver,
+                  use as decorative and furnishing materials, etc. Raw jute being bio-degradable and annually renewable source, it is considered
+                as an environment-friendly crop and it helps in the maintenance of the environment and ecological balance. Further attraction
+                of Jute lies in its easy availability, inexhaustible quantity at a comparatively cheaper rate. Moreover, it can easily be 
+                blended with other natural and manmade fibres.Although Jute acreage has stabilized around 8 lakh hectares in the country,
+                jute productivity has more than doubled to 22.12 q/ha in 2010-11 since partition of the country from 11 qtl per ha and the
+                total production of raw jute in the country is about 10.58 million bales of 180 kg each. This has happened due to development
+                of short duration high yielding varieties as well as other production technologies by ICAR including fertilizer management, 
+                weed management, farm machineries and pest management. CRIJAF (ICAR) has developed around 15 high yielding varieties of jute
+                and allied fibres. Production and distribution of certified seed of newly released varieties are the need of the hour for 
+                further improvement in productivity. ICAR has taken the initiatives for production of quality seed of newly released
+                 varieties of jute in its farms which may increase the yield by at least 20-30%. Five most important issues namely,
+                improvement in productivity, quality improvement, retting of jute, farm machineries and quality seed production are 
+                addressed by the ICAR through various on-going projects, which have contributed to the present level of production
+                with adequate support from the Jute Technology Mission and Directorate of Jute Development of the Ministry
+                of Agriculture.With its insignificant coverage of total cultivated area, it plays a predominant role in the 
+                country’s economy by generating employment, earning foreign exchange, solving many of the socio-economic problems,
+                etc. In earlier years, Jute was considered as a Golden Fibre but there after it had to pass through different critical
+                situation. The main problem came in the way with the introduction of synthetic fibre by the end of sixties/early 
+                seventies. After the development of diversified product of jute fibre and due to growing concern about the
+                 environment pollution, the importance of jute has again revived.</p>
+                 <img src="{{ url_for('static', filename='jute.png') }}" alt="Wheat" width="400">
+          
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>© 2024 Farmer Support. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script> <!-- Optional: Add a script file for additional interactivity -->
+</body>
+</html>

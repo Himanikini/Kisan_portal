@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='program.css') }}">
+    <title>Watch Now - Farmer Support</title>
+</head>
+<body>
+
+    <header class="header">
+        <h1>Watch Now</h1>
+        <nav>
+            <a href="login">Home</a>
+            <a href="login">Service</a>
+            <a href="contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="card-container">
+        <div class="card">
+            <img src="{{ url_for('static', filename='risk1.jpg') }}" alt="Video 1">
+            <h2>Risk Management</h2>
+            <p>What Every Farmer Needs to Know??</p>
+            <a href="https://youtu.be/D2IlWwLhkco" class="btn btn-blue">Watch Now</a>
+        </div>
+        
+        <div class="card">
+            <img src="{{ url_for('static', filename='risk2.jpg') }}" alt="Video 2">
+            <h2>Agriculture Risk</h2>
+            <p>Agriculture Risk Management (ARM) </p>
+            <a href="https://youtu.be/pHmRN8KwZ2Y" class="btn btn-blue">Watch Now</a>
+        </div>
+        
+        <div class="card">
+            <img src="{{ url_for('static', filename='risk3.jpg') }}" alt="Video 3">
+            <h3>शेतीवरील परिसंवाद</h3>
+            <p>शेतीवरील परिसंवाद </p>
+            <a href="https://youtu.be/pHmRN8KwZ2Y" class="btn btn-blue">Watch Now</a>
+        </div> 
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>© 2024 Farmer Support. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='wheat.css') }}">
+    <title>Crop Management</title>
+</head>
+<body>
+    <div class="popup">
+        <div class="popup-content"></div>
+       </div>
+       <script>
+        const popup = document.querySelector('.popup');
+        const x = document.querySelector('.popup-content');
+        let isDragging = false;
+        let offsetX, offsetY;
+        window.addEventListener('dblclick', () => {
+        popup.classList.add('showPopup');
+        x.classList.add('showPopup');
+        });
+        x.addEventListener('mousedown', (e) => {
+        isDragging = true;
+        offsetX = e.clientX - x.getBoundingClientRect().left;
+        offsetY = e.clientY - x.getBoundingClientRect().top;
+        x.classList.add('dragging');
+        e.preventDefault();
+        });
+        window.addEventListener('mousemove', (e) => {
+        if (isDragging) {
+        x.style.left = (e.clientX - offsetX) + 'px';
+        x.style.top = (e.clientY - offsetY) + 'px';
+        }
+        });
+        window.addEventListener('mouseup', () => {
+        if (isDragging) {
+        x.classList.remove('dragging');
+        isDragging = false;
+        }
+        });
+        x.addEventListener('click', () => {
+    popup.classList.remove('showPopup');
+    x.classList.remove('showPopup');
+});
+
+function displaySecondMessage() {
+    var secondMessage = document.createElement("p");
+    secondMessage.textContent = "Watch video for better understanding";
+    secondMessage.style.color = "black";
+    var schemeLink = document.createElement("a");
+    schemeLink.href = "seed"; // Link to your scheme.html file
+    schemeLink.textContent = "program.com";
+    schemeLink.target = "_blank";
+    
+    secondMessage.appendChild(document.createTextNode(" visit "));
+    secondMessage.appendChild(schemeLink);
+    
+    x.appendChild(secondMessage);
+    x.style.display = "block";
+}
+
+        setTimeout(function () {
+        displaySecondMessage();
+        }, 2500);
+        function displayThirdMessage() {
+        var thirdMessage = document.createElement("p");
+        thirdMessage.textContent = "Explore Goverment scheme.";
+        thirdMessage.style.color = "black";
+        thirdMessage.style.fontStyle = "bold";
+        x.appendChild(thirdMessage);
+        var googleLink = document.createElement("a");
+        googleLink.href = "scheme";
+        googleLink.textContent = "goverment.com";
+        googleLink.target = "_blank";
+        var googleMessage = document.createElement("p");
+        thirdMessage.appendChild(document.createTextNode("Visit "));
+        thirdMessage.appendChild(googleLink);
+        x.appendChild(googleMessage);
+        }
+        // Call the function to display third message
+        displayThirdMessage();
+       </script>
+
+    <header class="header">
+        <h1>Crop Management</h1>
+        <nav>
+            <a href="login.html">Home</a>
+            <a href="login.html">Service</a>
+            <a href="contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="background-container">
+        <div id="wheat-info" class="wheat-info">
+            <h2>Crop Management</h2>
+            <nav>
+                <a href="Cropmanagement">English</a>
+                <a href="cropmanagementhindi">Hindi</a>
+                <a href="cropmanagementmarathi">Marathi</a>
+            </nav>
+            <p>कृषि में फसल प्रबंधन के लिए कई महत्वपूर्ण तकनीकियाँ हैं। यहाँ कुछ महत्वपूर्ण फसल प्रबंधन के तरीके हैं:
+                <br>
+
+                1. सही बीज चुनाव: अच्छी उगाई के लिए सही बीजों का चयन करें। बीजों की गुणवत्ता, पौष्टिकता, और प्रदर्शन को ध्यान में रखें।
+            </br>
+                <br>
+                
+                2. उपयुक्त खाद्यान: फसलों के लिए उपयुक्त खाद्यान का चयन करें। मिट्टी के पोषण स्तर को विचार में रखते हुए खाद्यान का उपयोग करें।
+            </br>
+            <br>
+                3. समय पर बुआई: सही समय पर फसल की बुआई करें ताकि फसल का प्रदर्शन अच्छा हो।
+            </br>
+             <br>   
+                4. पानी प्रबंधन: पानी का उपयोग सही रूप से करें। सिंचाई की सही तकनीकों का उपयोग करें और जल संसाधन का उपयोग करें।
+            </br>
+                <br>  
+                5. रोग और कीट प्रबंधन: फसलों को रोग और कीटों से बचाने के लिए उपयुक्त कीटनाशकों का उपयोग करें।
+            </br>
+                <br>  
+                6. हरी खेती: स्थानीय फसलें उगाने, फसलों को आदर्श तरीके से बांचने और खेती के तरीकों को सुधारने के लिए हरी खेती का प्रयोग करें।
+            </br>
+                <br>  
+                7. विविधता: मिश्रित खेती का प्रयोग करें, जिससे जमीन की उपयोगिता बढ़ती है और फसलों के लिए आवश्यक पोषण सामग्री उपलब्ध होती है।
+                
+                ये थे कुछ मुख्य फसल प्रबंधन के तरीके। इन्हें ध्यान में रखते हुए किसानों को अपनी कृषि प्रक्रिया को सुधारने में मदद मिलेगी।.</br></p>
+                <img src="{{ url_for('static', filename='cropmanagement.jpg') }}" alt="Wheat" width="400">
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>© 2024 Farmer Support. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script> <!-- Optional: Add a script file for additional interactivity -->
+</body>
+</html>

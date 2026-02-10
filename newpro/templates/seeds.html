@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='seeds.css') }}">
+    <title>Seed Shop</title>
+</head>
+<body>
+
+    <header class="header">
+        <h1>Kisan Bajar Seed Shop</h1>
+        <nav>
+            <a href="login">Home</a>
+            <a href="login">Service</a>
+            <a href="contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="selling-page">
+
+        <!-- Seed Card 1 -->
+        <div class="seed-card">
+            <img src="{{ url_for('static', filename='wheat.jpg') }}" alt="Grain Seeds">
+            <div class="seed-info">
+                <h2>Wheat Seeds</h2>
+                <p>High-quality Wheat seeds for your farm. (1 kg)</p>
+                <p class="price">50 Rs</p>
+                <a href="#wheat" class="btn btn-green">Buy Now</a>
+            </div>
+        </div>
+
+        <!-- Seed Card 2 -->
+        <div class="seed-card">
+            <img src="{{ url_for('static', filename='rice.jpg') }}" alt="Grain Seeds">
+            <div class="seed-info">
+                <h2>Rice Seeds</h2>
+                <p>High-quality Rice seeds for your farm. (1 kg)</p>
+                <p class="price">236 Rs</p>
+                <a href="#wheat" class="btn btn-green">Buy Now</a>
+            </div>
+        </div>
+
+        <!-- Seed Card 3 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='sugarcane.jpg') }}" alt="Grain Seeds">
+    <div class="seed-info">
+        <h2>Sugarcane Seeds</h2>
+        <p>High-quality Sugarcane seeds for your farm. (1 kg)</p>
+        <p class="price">180 Rs</p>
+        <a href="#sugarcane" class="btn btn-green">Buy Now</a>
+    </div>
+</div>
+
+<!-- Seed Card 4 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='maize.jpg') }}" alt="Grain Seeds">
+    <div class="seed-info">
+        <h2>Maize Seeds</h2>
+        <p>High-quality Maize seeds for your farm. (1 kg)</p>
+        <p class="price">309 Rs</p>
+        <a href="#maize" class="btn btn-green">Buy Now</a>
+    </div>
+</div>
+
+<!-- Seed Card 5 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='rose.jpg') }}" alt="Flower Seeds">
+    <div class="seed-info">
+        <h2>Rose Seeds</h2>
+        <p>Beautiful Rose seeds to enhance the aesthetics of your farm or garden. (50 per packet)</p>
+        <p class="price">100 Rs</p>
+        <a href="#rose" class="btn btn-green">Buy Now</a>
+    </div>
+</div>
+
+<!-- Seed Card 6 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='marigold.jpg') }}" alt="Flower Seeds">
+    <div class="seed-info">
+        <h2>Marigold Seeds</h2>
+        <p>Beautiful Marigold seeds to enhance the aesthetics of your farm or garden. (50 per packet)</p>
+        <p class="price">50 Rs</p>
+        <a href="#marigold" class="btn btn-green">Buy Now</a>
+    </div>
+</div>
+
+<!-- Seed Card 7 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='sunflower.jpg') }}" alt="Flower Seeds">
+    <div class="seed-info">
+        <h2>Sunflower Seeds</h2>
+        <p>Beautiful Sunflower seeds to enhance the aesthetics of your farm or garden. (50 per packet)</p>
+        <p class="price">60 Rs</p>
+        <a href="#sunflower" class="btn btn-green">Buy Now</a>
+    </div>
+</div>
+
+<!-- Seed Card 8 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='jasmine.jpg') }}" alt="Flower Seeds">
+    <div class="seed-info">
+        <h2>Jasmine Seeds</h2>
+        <p>Beautiful Jasmine seeds to enhance the aesthetics of your farm or garden. (50 per packet)</p>
+        <p class="price">50 Rs</p>
+        <a href="#jasmine" class="btn btn-green">Buy Now</a>
+    </div>
+</div>
+
+<!-- Seed Card 9 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='mango.jpg') }}" alt="Fruit Seeds">
+    <div class="seed-info">
+        <h2>Mango Plant</h2>
+        <p>Mango Plant for your farm.</p>
+        <p class="price">30 Rs</p>
+        <a href="#mango" class="btn btn-green">Buy Now</a>
+    </div>
+</div>
+
+<!-- Seed Card 10 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='pomegranate.jpg') }}" alt="Fruit Seeds">
+    <div class="seed-info">
+        <h2>Pomegranate Plant</h2>
+        <p>Pomegranate Plant for your farm.</p>
+        <p class="price">20 Rs</p>
+        <a href="#pomegranate" class="btn btn-green">Buy Now</a>
+    </div>
+</div>
+
+<!-- Seed Card 11 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='guava.jpg') }}" alt="Fruit Seeds">
+    <div class="seed-info">
+        <h2>Guava Plant</h2>
+        <p>Guava Plant for your farm.</p>
+        <p class="price">20 Rs</p>
+        <a href="#guava" class="btn btn-green">Buy Now</a>
+    </div>
+</div>
+
+<!-- Seed Card 12 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='apple.jpg') }}" alt="Fruit Seeds">
+    <div class="seed-info">
+        <h2>Apple Plant</h2>
+        <p>Apple Plant for your farm.</p>
+        <p class="price">25 Rs</p>
+        <a href="#apple" class="btn btn-green">Buy Now</a>
+    </div>
+</div>
+
+<!-- Seed Card 13 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='tomato.jpg') }}" alt="Vegetable Seeds">
+    <div class="seed-info">
+        <h2>Tomato Seeds</h2>
+        <p>Tomato seeds for your farm.</p>
+        <p class="price">40 Rs</p>
+        <a href="#tomato" class="btn btn-green">Buy Now</a>
+    </div>
+</div>
+
+<!-- Seed Card 14 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='cucumber.jpg') }}" alt="Vegetable Seeds">
+    <div class="seed-info">
+        <h2>Cucumber Seeds</h2>
+        <p>Cucumber seeds for your farm.</p>
+        <p class="price">30 Rs</p>
+        <a href="#cucumber" class="btn btn-green">Buy Now</a>
+    </div>
+</div>
+
+<!-- Seed Card 15 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='carrot.jpg') }}" alt="Vegetable Seeds">
+    <div class="seed-info">
+        <h2>Carrot Seeds</h2>
+        <p>Carrot seeds for your farm.</p>
+        <p class="price">25 Rs</p>
+        <a href="#carrot" class="btn btn-green">Buy Now</a>
+    </div>
+</div>
+
+<!-- Seed Card 16 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='broccoli.jpg') }}" alt="Vegetable Seeds">
+    <div class="seed-info">
+        <h2>Broccoli Seeds</h2>
+        <p>Broccoli seeds for your farm.</p>
+        <p class="price">70 Rs</p>
+        <a href="#broccoli" class="btn btn-green">Buy Now</a>
+    </div>
+</div>
+
+    </div>
+
+    <footer class="footer">
+        <p>© 2024 Seed Shop. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

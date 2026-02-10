@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='wheat.css') }}">
+    <title>Crop Management</title>
+</head>
+<body>
+    <div class="popup">
+        <div class="popup-content"></div>
+       </div>
+       <script>
+        const popup = document.querySelector('.popup');
+        const x = document.querySelector('.popup-content');
+        let isDragging = false;
+        let offsetX, offsetY;
+        window.addEventListener('dblclick', () => {
+        popup.classList.add('showPopup');
+        x.classList.add('showPopup');
+        });
+        x.addEventListener('mousedown', (e) => {
+        isDragging = true;
+        offsetX = e.clientX - x.getBoundingClientRect().left;
+        offsetY = e.clientY - x.getBoundingClientRect().top;
+        x.classList.add('dragging');
+        e.preventDefault();
+        });
+        window.addEventListener('mousemove', (e) => {
+        if (isDragging) {
+        x.style.left = (e.clientX - offsetX) + 'px';
+        x.style.top = (e.clientY - offsetY) + 'px';
+        }
+        });
+        window.addEventListener('mouseup', () => {
+        if (isDragging) {
+        x.classList.remove('dragging');
+        isDragging = false;
+        }
+        });
+        x.addEventListener('click', () => {
+    popup.classList.remove('showPopup');
+    x.classList.remove('showPopup');
+});
+
+function displaySecondMessage() {
+    var secondMessage = document.createElement("p");
+    secondMessage.textContent = "Watch video for better understanding";
+    secondMessage.style.color = "black";
+    var schemeLink = document.createElement("a");
+    schemeLink.href = "seed"; // Link to your scheme.html file
+    schemeLink.textContent = "program.com";
+    schemeLink.target = "_blank";
+    
+    secondMessage.appendChild(document.createTextNode(" visit "));
+    secondMessage.appendChild(schemeLink);
+    
+    x.appendChild(secondMessage);
+    x.style.display = "block";
+}
+
+        setTimeout(function () {
+        displaySecondMessage();
+        }, 2500);
+        function displayThirdMessage() {
+        var thirdMessage = document.createElement("p");
+        thirdMessage.textContent = "Explore Goverment scheme.";
+        thirdMessage.style.color = "black";
+        thirdMessage.style.fontStyle = "bold";
+        x.appendChild(thirdMessage);
+        var googleLink = document.createElement("a");
+        googleLink.href = "scheme";
+        googleLink.textContent = "goverment.com";
+        googleLink.target = "_blank";
+        var googleMessage = document.createElement("p");
+        thirdMessage.appendChild(document.createTextNode("Visit "));
+        thirdMessage.appendChild(googleLink);
+        x.appendChild(googleMessage);
+        }
+        // Call the function to display third message
+        displayThirdMessage();
+       </script>
+    <header class="header">
+        <h1>Crop management</h1>
+        <nav>
+            <a href="login">Home</a>
+            <a href="login">Service</a>
+            <a href="contact">Contact</a>
+        </nav>
+    </header>
+    
+
+    <div class="background-container">
+        <div id="wheat-info" class="wheat-info">
+            <h2>Crop Management</h2>
+            <nav>
+                <a href="Cropmanagementl">English</a>
+                <a href="cropmanagementhindi">Hindi</a>
+                <a href="cropmanagementmarathi">Marathi</a>
+            </nav>
+            <p>Crop management in agriculture refers to the practices and techniques employed by farmers to maximize the yield and quality of their crops while minimizing negative environmental impacts. Here are some key aspects of crop management in English:
+            <br> 
+            1. **Soil Preparation**: This involves activities like plowing, harrowing, and tilling to create a suitable seedbed for planting. Proper soil preparation ensures good seed-to-soil contact and optimal conditions for root growth.
+         </br>
+            <br>
+                2. **Crop Selection**: Farmers choose which crops to grow based on factors like soil type, climate, market demand, and crop rotation schedules. Selecting appropriate crop varieties is crucial for maximizing yield and resilience to pests and diseases.
+            </br>
+            <br> 
+                3. **Planting**: Farmers must plant crops at the right time and spacing to optimize growth and yield. Factors such as seed depth, row spacing, and planting density influence plant establishment and canopy development.
+            </br>
+            <br>
+                4. **Fertilization**: Proper fertilization is essential for providing crops with essential nutrients for growth. Farmers may use chemical fertilizers, organic amendments, or a combination of both to meet crop nutrient requirements.
+            </br>
+            <br>
+                5. **Irrigation**: Efficient water management is critical for crop success, especially in areas with limited rainfall or erratic weather patterns. Farmers utilize various irrigation methods, such as drip irrigation, sprinkler irrigation, or flood irrigation, to supply crops with the right amount of water at the right time.
+            </br>
+            <br>
+                6. **Weed Control**: Weeds compete with crops for water, nutrients, and sunlight, reducing yields and quality. Farmers employ strategies like mechanical cultivation, mulching, and herbicide application to manage weed populations effectively.
+            </br>
+            <br>
+                7. **Pest and Disease Management**: Farmers must monitor crops for pests and diseases and implement appropriate control measures to minimize damage. Integrated Pest Management (IPM) approaches combine cultural, biological, and chemical control methods to sustainably manage pest and disease pressures.
+            </br>
+            <br>
+                8. **Crop Monitoring**: Regular monitoring of crop growth, development, and health allows farmers to identify issues early and make timely adjustments. Monitoring techniques may include visual inspections, scouting, remote sensing, and digital technologies.
+            </br>
+            <br>
+                9. **Harvesting**: Timing harvests correctly ensures optimal crop quality and yield. Farmers use various harvesting equipment and techniques tailored to specific crops, such as combine harvesters for grains and hand harvesting for fruits and vegetables.
+            </br>
+            <br>
+                10. **Post-Harvest Handling**: Proper handling and storage of harvested crops are crucial for preserving quality and preventing losses. Farmers may employ techniques like drying, cooling, curing, and packaging to maintain crop freshness and marketability.
+            </br>
+            <br>
+                11. **Crop Rotation and Diversification**: Rotating crops and diversifying plantings help improve soil health, break pest and disease cycles, and enhance overall farm resilience. Farmers strategically plan crop rotations to optimize yields and long-term sustainability.
+            </br>
+            <br>
+                12. **Environmental Stewardship**: Sustainable crop management practices aim to minimize negative environmental impacts, such as soil erosion, water pollution, and biodiversity loss. Conservation practices like cover cropping, no-till farming, and agroforestry promote soil health, biodiversity, and ecosystem services.
+                
+                Effective crop management requires a combination of scientific knowledge, practical experience, and ongoing innovation to address the dynamic challenges facing modern agriculture.</br></p>
+                <img src="{{ url_for('static', filename='cropmanagement.jpg') }}" alt="Wheat" width="400">
+        </div>
+    </div>
+
+    
+
+    <footer class="footer">
+        <p>© 2024 Farmer Support. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script> <!-- Optional: Add a script file for additional interactivity -->
+</body>
+</html>

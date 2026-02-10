@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta http-equiv="X-UA-Compatible" content="IE=edge">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Unwanted message</title>
+ <style>
+ .popup {
+ position: relative;
+ top: 590px;
+ left: 680px;
+ display: grid;
+ place-content: center;
+ pointer-events: none;
+ transition: all ease 2s;
+ }
+ .popup-content {
+ width: 250px;
+ height: 200px;
+ background-color:transparent;
+ padding: 1rem;
+ box-shadow: 0 0.5rem rgba(0, 0, 0, .5);
+ border-radius: .5rem;
+ opacity: 0;
+ transform: translateY(-50%) translateX(-50%);
+ transition: 200ms ease-in-out opacity,
+ 200ms ease-in-out transform;
+ cursor: pointer;
+ }
+ .popup-content.dragging {
+ cursor: grab;
+ }
+ .popup h1:active {
+ transform: scale(.9);
+ }
+ .showPopup {
+ opacity: 1;
+ pointer-events: all;
+ }
+ </style>
+</head>
+<body>
+<div class="popup">
+ <div class="popup-content"></div>
+</div>
+<script>
+ const popup = document.querySelector('.popup');
+ const x = document.querySelector('.popup-content');
+ let isDragging = false;
+ let offsetX, offsetY;
+ window.addEventListener('dblclick', () => {
+ popup.classList.add('showPopup');
+ x.classList.add('showPopup');
+ });
+ x.addEventListener('mousedown', (e) => {
+ isDragging = true;
+ offsetX = e.clientX - x.getBoundingClientRect().left;
+ offsetY = e.clientY - x.getBoundingClientRect().top;
+ x.classList.add('dragging');
+ e.preventDefault();
+ });
+ window.addEventListener('mousemove', (e) => {
+ if (isDragging) {
+ x.style.left = (e.clientX - offsetX) + 'px';
+ x.style.top = (e.clientY - offsetY) + 'px';
+ }
+ });
+ window.addEventListener('mouseup', () => {
+ if (isDragging) {
+ x.classList.remove('dragging');
+ isDragging = false;
+ }
+ });
+ x.addEventListener('click', () => {
+ popup.classList.remove('showPopup');
+ x.classList.remove('showPopup');
+ });
+ function displaySecondMessage() {
+ var secondMessage = document.createElement("p");
+ secondMessage.textContent = "Watch YouTube videos also ";
+ var googleLink = document.createElement("a");
+ googleLink.href = "http://www.youtube.com/";
+ googleLink.textContent = "www.youtube.com";
+ googleLink.target = "_blank";
+ secondMessage.appendChild(document.createTextNode(" visit "));
+ secondMessage.appendChild(googleLink);
+ x.appendChild(secondMessage);
+ x.style.display = "block";
+ }
+ setTimeout(function () {
+ displaySecondMessage();
+ }, 2500);
+ function displayThirdMessage() {
+ var thirdMessage = document.createElement("p");
+ thirdMessage.textContent = "This seed is available with this fertilizer.";
+ thirdMessage.style.color = "black";
+ thirdMessage.style.fontStyle = "bold";
+ x.appendChild(thirdMessage);
+ var googleLink = document.createElement("a");
+ googleLink.href = "http://www.google.com/";
+ googleLink.textContent = "farmer.com";
+ googleLink.target = "_blank";
+ var googleMessage = document.createElement("p");
+ thirdMessage.appendChild(document.createTextNode("Visit "));
+ thirdMessage.appendChild(googleLink);
+ x.appendChild(googleMessage);
+ }
+ // Call the function to display third message
+ displayThirdMessage();
+</script>
+</body>
+</html>

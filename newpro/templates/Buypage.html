@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buypage</title>
+</head>
+<style>
+    .product-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 300px;
+}
+
+.product-info {
+  text-align: center;
+}
+
+.button-container {
+  display: flex;
+  gap: 16px;
+}
+
+.size-container {
+  display: flex;
+  flex-direction: column;
+gap: 8px;
+}
+</style>
+<body>
+    <div class="product-container">
+  <div class="product-info">
+    <h2>Home Product &gt; T-Shirt</h2>
+    <h3>T-Shirts for Men</h3>
+    <h4>MY LIFE<br>MY RULES</h4>
+    <p>$40</p>
+    <p>Size: M</p>
+    <p>Quantity: 1</p>
+  </div>
+  <div class="button-container">
+    <button id="add-to-cart">Add to Cart</button>
+    <button id="buy-now">Buy Now</button>
+  </div>
+  <div class="size-container">
+    <p>Sizes:</p>
+    <p>XL</p>
+    <p>XXL</p>
+  </div>
+</div>
+<script>
+const addToCartButton = document.getElementById("add-to-cart");
+    const buyNowButton = document.getElementById("buy-now");
+    
+    addToCartButton.addEventListener("click", () => {
+      console.log("Added to cart!");
+    });
+    
+    buyNowButton.addEventListener("click", () => {
+      console.log("Bought now!");
+    });</script>
+</body>
+</html>

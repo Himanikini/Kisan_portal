@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='wheat.css') }}">
+    <title>Crop Management</title>
+</head>
+<body>
+    <div class="popup">
+        <div class="popup-content"></div>
+       </div>
+       <script>
+        const popup = document.querySelector('.popup');
+        const x = document.querySelector('.popup-content');
+        let isDragging = false;
+        let offsetX, offsetY;
+        window.addEventListener('dblclick', () => {
+        popup.classList.add('showPopup');
+        x.classList.add('showPopup');
+        });
+        x.addEventListener('mousedown', (e) => {
+        isDragging = true;
+        offsetX = e.clientX - x.getBoundingClientRect().left;
+        offsetY = e.clientY - x.getBoundingClientRect().top;
+        x.classList.add('dragging');
+        e.preventDefault();
+        });
+        window.addEventListener('mousemove', (e) => {
+        if (isDragging) {
+        x.style.left = (e.clientX - offsetX) + 'px';
+        x.style.top = (e.clientY - offsetY) + 'px';
+        }
+        });
+        window.addEventListener('mouseup', () => {
+        if (isDragging) {
+        x.classList.remove('dragging');
+        isDragging = false;
+        }
+        });
+        x.addEventListener('click', () => {
+    popup.classList.remove('showPopup');
+    x.classList.remove('showPopup');
+});
+
+function displaySecondMessage() {
+    var secondMessage = document.createElement("p");
+    secondMessage.textContent = "Watch video for better understanding";
+    secondMessage.style.color = "black";
+    var schemeLink = document.createElement("a");
+    schemeLink.href = "seed"; // Link to your scheme.html file
+    schemeLink.textContent = "program.com";
+    schemeLink.target = "_blank";
+    
+    secondMessage.appendChild(document.createTextNode(" visit "));
+    secondMessage.appendChild(schemeLink);
+    
+    x.appendChild(secondMessage);
+    x.style.display = "block";
+}
+
+        setTimeout(function () {
+        displaySecondMessage();
+        }, 2500);
+        function displayThirdMessage() {
+        var thirdMessage = document.createElement("p");
+        thirdMessage.textContent = "Explore Goverment scheme.";
+        thirdMessage.style.color = "black";
+        thirdMessage.style.fontStyle = "bold";
+        x.appendChild(thirdMessage);
+        var googleLink = document.createElement("a");
+        googleLink.href = "scheme";
+        googleLink.textContent = "goverment.com";
+        googleLink.target = "_blank";
+        var googleMessage = document.createElement("p");
+        thirdMessage.appendChild(document.createTextNode("Visit "));
+        thirdMessage.appendChild(googleLink);
+        x.appendChild(googleMessage);
+        }
+        // Call the function to display third message
+        displayThirdMessage();
+       </script>
+    <header class="header">
+        <h1>Crop Management</h1>
+        <nav>
+            <a href="login">Home</a>
+            <a href="login">Service</a>
+            <a href="contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="background-container">
+        <div id="wheat-info" class="wheat-info">
+            <h2>Crop Management</h2>
+            <nav>
+                <a href="Cropmanagement">English</a>
+                <a href="cropmanagementhindi">Hindi</a>
+                <a href="cropmanagementmarathi">Marathi</a>
+            </nav>
+            <p>कृषीसाठी शेतीच्या व्यवस्थापनाचे महत्त्वपूर्ण आणि महत्त्वपूर्ण घटक आहेत. या व्यवस्थापनाच्या प्रमुख पहिल्या चरणात, शेतीचे क्षेत्र, जलस्रोत, मृदा स्वाक्षरता, वातावरणीय अवस्था, आणि सापडणारी प्रतिक्रिया यासारखी अनेक खासगी गोष्टींचे मूल्यमापन केले जाते. शेतीचे अभ्यास आणि अनुभव केवळ शेतीसाठी महत्त्वाचे आहेत, पण या प्रकारच्या माहितींचे आधार घेऊन शेतीच्या क्षेत्राचे समृद्धिकरण करण्यात मदत होते.
+
+                शेतीच्या व्यवस्थापनात सर्वात महत्त्वपूर्ण गोष्टी मध्ये एक अत्यंत महत्त्वाचं आहे - ते अन्नद्रव्ये कशी प्राप्त करायची ते संदर्भीय आणि क्षेत्रानुसारित आहे. या निवडक प्रदर्शनाचा मुख्य लक्ष अचूक किंवा अधिक उत्तम प्राप्तीच्या प्रणाल्यांच्या माध्यमातून उपजी निर्माण करणे आहे. तसेच, पिकाच्या प्रकारावर, शेतीच्या बाजारीत स्थितीवर, आणि प्रणाल्यांच्या तयारीच्या प्रक्रियेवर आधारित असलेल्या शेतीसाठी प्रत्येक क्षेत्रात विविध प्रकारचे व्यवस्थापन प्रणाली असतात.
+                
+                शेतीच्या व्यवस्थापनात संशोधन, सुधारणा, विकास, आणि विविध प्रणाल्यांचे अनुसंधान यांचे महत्त्वाचे प्रयत्न केले जाते. शेतीचे उत्पादन सुधारण्यासाठी नवीन तंत्रज्ञान, उत्पादन पद्धती, आणि स्वच्छता कसा वापरायचा हे वाढत असते. साथी, बागायती, पाणी व्यवस्थापन, खरपतवार, आणि कीटकनाशक यासारख्या क्षेत्रात तंत्रज्ञानिक सुधारणा आणि सामग्रींचा वापर केला जातो.
+                
+                एखाद्या क्षेत्रात व्यवस्थापन कसा करावा, हे कितीही रंजक आहे. शेतीच्या व्यवस्थापनात योग्य निर्णय घेण्यासाठी, शेतीच्या परिस्थितीवर, अर्थात क्षेत्राच्या भौगोलिक, जलसंपत्तीच्या, आणि सांगण्यातील अन्य आणि प्रचंड गोष्टींवर आधारित निर्णय घेतले जाते.
+                
+                शेतीच्या व्यवस्थापनाच्या प्रक्रियेमध्ये अत्यंत महत्त्वपूर्ण घटक एका चांगल्या कामगारां</p>
+                <img src="{{ url_for('static', filename='cropmanagement.jpg') }}" alt="Wheat" width="400">
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>© 2024 Farmer Support. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script> <!-- Optional: Add a script file for additional interactivity -->
+</body>
+</html>

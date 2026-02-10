@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='wheat.css') }}">
+    <title>Wheat Information</title>
+</head>
+<body>
+
+    <header class="header">
+        <h1>Major Crops</h1>
+        <nav>
+            <a href="login">Home</a>
+            <a href="login">Service</a>
+            <a href="contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="background-container">
+        <div id="wheat-info" class="wheat-info">
+            <h2>Sugarcane - General Information</h2>
+            <nav>
+                <a href="sugarcane">English</a>
+                <a href="sugarcanehindi">Hindi</a>
+                <a href="sugarcanemarathi">Marathi</a>
+            </nav>
+            <p>Sugarcane (Saccharum officinarum) family Gramineae (Poaceae) is widely grown crop in India. It provides employment to over
+                 a million people directly or indirectly besides contributing significantly to the national exchequer. Sugarcane growing countries
+                  of the world lay between the latitude 36.7° north and 31.0° south of the equator extending from tropical to subtropical zones. 
+                  Sugar cane originated in New Guinea where it has been known for thousands of years. Sugar cane plants spread along human 
+                  migration routes to Asia and the Indian subcontinent. Here it cross-bred with some wild sugar cane relatives to produce the 
+                  commercial sugar cane we know today.Cultivation of sugarcane in India dates back to the Vedic period. The earliest mention of 
+                  sugarcane cultivation is found in Indian writings of the period 1400 to 1000 B.C. It is now widely accepted that India is the 
+                  original home of Saccharum species. Saccharum barberi and Polynesian group of island especially New Guinea is the centre of 
+                  origin of S. officinarum. It belongs to family Gramineae (Poaceae), class monocotyledons and order glumaceae sub family 
+                  panicoidae, tribe Andripogoneae and sub tribe saccharininea. The cultivated canes belong to two main groups: (a) thin,
+                   hardy north Indian types S.barberi and S.Sinense and (b) thick, juicy noble canes Saccharum officinarum.
+                    Highly prized cane is S. officinarum.Broadly there are two distinct agro-climatic regions of sugarcane cultivation in India,
+                     viz., tropical and subtropical. However, five agro-climatic zones have been identified mainly for the purpose of varietal
+                      development. They are (i)North Western Zone (ii) North Central Zone (iii) North Eastern Zone (iv) Peninsular Zone (v) Coastal 
+                      Zone.Tropical region Shared about 45% and 55% of the total sugarcane area and production in the country, respectively along with 
+                      the average productivity of 77 t/ha (2011-12). Sub-tropical region
+                     accounted for about 55% and 45% of total area and production of sugarcane with an average productivity about 63 t/ha (2011-12)</p>
+                     <img src="{{ url_for('static', filename='sugarcane.jpg') }}" alt="Wheat" width="400">
+
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>© 2024 Farmer Support. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script> <!-- Optional: Add a script file for additional interactivity -->
+</body>
+</html>

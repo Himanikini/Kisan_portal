@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Popup Message</title>
+<style>
+    #popup {
+        display: none;
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background-color:white;
+        padding: 20px;
+        border: 0.1px solid white;
+        height: 250px;
+        width: 320px;
+        border-radius: 20px;
+        transition: all ease 5s;
+    }
+    #popup:hover{
+         background-color: rgb(136, 68, 68);
+    }
+</style>
+</head>
+<body>
+
+<p id="popup">
+</p>
+
+<script>
+    // Get the popup element
+    var popup = document.getElementById("popup");
+
+    // Display the popup message
+    popup.style.display = "block";
+
+    // Hide the popup message after 10 seconds
+    setTimeout(function(){
+        popup.style.display = "none";
+        displaySecondMessage();
+    }, 3990);
+
+    // Function to display another message after hiding the popup
+    function displaySecondMessage() {
+        var secondMessage = document.createElement("p");
+        secondMessage.textContent = "Watch YouTube videos also ";
+        
+        var googleLink = document.createElement("a");
+        googleLink.href = "https://www.google.com";
+        googleLink.textContent = "www.google.com";
+        googleLink.target = "_blank"; // Open link in a new tab
+        
+        secondMessage.appendChild(document.createTextNode(" and "));
+        secondMessage.appendChild(googleLink);
+
+        popup.appendChild(secondMessage);
+        popup.style.display = "block";
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='seeds.css') }}">
+
+    <title>Pesticide Shop</title>
+</head>
+<body>
+
+    <header class="header">
+        <h1>Kisan Bajar Seed Shop</h1>
+        <nav>
+            <a href="login">Home</a>
+            <a href="login">Service</a>
+            <a href="contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="selling-page">
+
+        <!-- Seed Card 1 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='HERBAL GARDEN PROTECTION SPRAY FOR PEST AND FUNGI PROTECTION.PNG') }}" alt="Grain Seeds">
+    <div class="seed-info">
+        <h2>Herbal garden</h2>
+        <p>High-quality Herbal garden for your farm. (500 Ml)</p>
+        <p class="price">475 Rs</p>
+        <a href="#wheat" class="btn btn-green" id="buy-now-btn">Buy Now</a>
+    </div>
+</div>
+
+<!-- Seed Card 2 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='Katyayani Sarvashakti Organic Pesticide.PNG') }}" alt="Grain Seeds">
+    <div class="seed-info">
+        <h2>Katyayani Sarvashakti Organic Pesticide</h2>
+        <p>Katyayani Sarvashakti Organic Pesticide farm. (1 kg)</p>
+        <p class="price">250 Rs</p>
+        <!-- Added an ID to the anchor tag for easier JavaScript targeting -->
+        <a href="#wheat" id="buy-now-btn" class="btn btn-green" id="buy-now-btn">Buy Now</a>
+    </div>
+</div>
+
+
+<!-- Seed Card 3 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='TrustBasket Concentrated.PNG') }}" alt="Grain Seeds">
+    <div class="seed-info">
+        <h2>TrustBasket Concentrated</h2>
+        <p>TrustBasket Concentrated for your farm. (100 ml)</p>
+        <p class="price">180 Rs</p>
+        <a href="#wheat" class="btn btn-green" id="buy-now-btn">Buy Now</a>
+    </div>
+</div>
+
+<!-- Seed Card 4 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='Plant Guard Organic.PNG') }}" alt="Grain Seeds">
+    <div class="seed-info">
+        <h2>Plant Guard Organic</h2>
+        <p>Plant Guard Organic for your farm. (70 ml)</p>
+        <p class="price">199 Rs</p>
+        <a href="#wheat" class="btn btn-green" id="buy-now-btn">Buy Now</a>
+    </div>
+</div>
+
+<!-- Seed Card 5 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='Green Wood Organic Pure.PNG') }}" alt="Flower Seeds">
+    <div class="seed-info">
+        <h2>Green Wood Organic Pure</h2>
+        <p>Green Wood Organic Pure farm or garden. (5 litre)</p>
+        <p class="price">450 Rs</p>
+        <a href="#wheat" class="btn btn-green" id="buy-now-btn">Buy Now</a>
+    </div>
+</div>
+
+<!-- Seed Card 6 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='Coragen Insecticide powered.PNG') }}" alt="Flower Seeds">
+    <div class="seed-info">
+        <h2>Coragen Insecticide powered</h2>
+        <p>Coragen Insecticide powered farm or garden. (60 Ml)</p>
+        <p class="price">348 Rs</p>
+        <a href="#wheat" class="btn btn-green" id="buy-now-btn">Buy Now</a>
+    </div>
+</div>
+
+<!-- Seed Card 7 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='Nutri Shield.PNG') }}" alt="Flower Seeds">
+    <div class="seed-info">
+        <h2>Nutri Sheidl</h2>
+        <p>Nutri Sheidl(1 per packet)</p>
+        <p class="price">350 Rs</p>
+        <a href="#wheat" class="btn btn-green" id="buy-now-btn">Buy Now</a>
+    </div>
+</div>
+
+<!-- Seed Card 8 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='flowerfertilizer.png') }}" alt="Flower Seeds">
+    <div class="seed-info">
+        <h2>flower fertilizer</h2>
+        <p>flower fertilizer farm or garden.(80 Ml)</p>
+        <p class="price">500 Rs</p>
+        <a href="#wheat" class="btn btn-green" id="buy-now-btn">Buy Now</a>
+    </div>
+</div>
+
+<!-- Seed Card 9 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='Plant protector.PNG') }}" alt="Fruit Seeds">
+    <div class="seed-info">
+        <h2>plant protector </h2>
+        <p>Plant protector for your farm.</p>
+        <p class="price">299 Rs</p>
+        <a href="#wheat" class="btn btn-green" id="buy-now-btn">Buy Now</a>
+    </div>
+</div>
+
+<!-- Seed Card 10 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='Combo pack.PNG') }}" alt="Fruit Seeds">
+    <div class="seed-info">
+        <h2>Combo pack</h2>
+        <p>Combo pack for your farm.</p>
+        <p class="price">250 Rs</p>
+        <a href="#wheat" class="btn btn-green" id="buy-now-btn">Buy Now</a>
+    </div>
+</div>
+
+<!-- Seed Card 11 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='Organic pesticide.PNG') }}" alt="Fruit Seeds">
+    <div class="seed-info">
+        <h2>Organic pesticide</h2>
+        <p>Organic pesticidefor your farm.</p>
+        <p class="price">250 Rs</p>
+        <a href="#wheat" id="buy-now-btn" class="btn btn-green">Buy Now</a>
+    </div>
+</div>
+
+<!-- Seed Card 12 -->
+<div class="seed-card">
+    <img src="{{ url_for('static', filename='Asth Neem.PNG') }}" alt="Fruit Seeds">
+    <div class="seed-info">
+        <h2>Asth Neem</h2>
+        <p>Asth Neem for your farm.(1500 ppm)</p>
+        <p class="price">350 Rs</p>
+        <a href="#wheat" id="buy-now-btn" class="btn btn-green">Buy Now</a>
+    </div>
+</div>
+    </div>
+
+    <footer class="footer">
+        <p>© 2024 Seed Shop. All rights reserved.</p>
+    </footer>
+    <script>
+        // Get all elements with the class 'buy-now-btn'
+        var buyNowButtons = document.querySelectorAll('#buy-now-btn');
+    
+        // Loop through each buy now button
+        buyNowButtons.forEach(function(button) {
+            // Add click event listener to each button
+            button.addEventListener('click', function(event) {
+                event.preventDefault(); // Prevent default action (in this case, following the href)
+    
+                // Retrieve information about the selected product
+                var productName = this.parentNode.querySelector('h2').innerText;
+                var productImg = this.parentNode.parentNode.querySelector('img').src;
+                var productPrice = this.parentNode.querySelector('.price').innerText;
+    
+                // Construct the checkout page dynamically
+                var checkoutPageContent = `
+                    <h2>Checkout</h2>
+                    <img src="${productImg}" width="400px"/>
+                    <p>Product: ${productName}</p>
+                    <p>Price: ${productPrice}</p>
+                    <!-- Add more fields for user information, payment, etc. as needed -->
+                    <button onclick="completePurchase()">Complete Purchase</button>
+                `;
+    
+                // Replace the content of the page with the checkout page content
+                document.body.innerHTML = checkoutPageContent;
+            });
+        });
+    
+        // Function to complete the purchase (you can implement this according to your requirements)
+        function completePurchase() {
+            // Implement your purchase logic here (e.g., sending data to a backend, redirecting to a payment gateway, etc.)
+            alert('Purchase completed successfully!');
+        }
+    </script>
+</body>
+</html>
